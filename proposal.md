@@ -1,7 +1,7 @@
 # Student-Performance-Analysis
 1. What is the project about?
 
-Project Title: Predicting Student Academic Success Using Early Performance Indicators.
+#Project Title: Predicting Student Academic Success Using Early Performance Indicators.
 
 Industry Context: Education.
 
