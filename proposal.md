@@ -22,18 +22,18 @@
 
 **4. Why this data?**
 
-Dataset: The dataset consists of various early academic indicators for students, including study time, tutoring, extracurricular participation, absenteeism, and GPA. It also includes demographic information (e.g., age, gender, parental education level).
+**Dataset**: The dataset consists of various early academic indicators for students, including study time, tutoring, extracurricular participation, absenteeism, and GPA. It also includes demographic information (e.g., age, gender, parental education level).
 
-Suitability: This dataset is appropriate as it contains both quantitative and qualitative factors that are expected to influence academic success, making it ideal for building a predictive model. These variables provide the necessary information to understand trends and relationships that affect student performance.
+**Suitability**: This dataset is appropriate as it contains both quantitative and qualitative factors that are expected to influence academic success, making it ideal for building a predictive model. These variables provide the necessary information to understand trends and relationships that affect student performance.
 
 **5. Team responsibilities**
 
-Data Acquisition: One team member will be responsible for gathering and preparing the dataset, ensuring it’s clean and complete.
+**Data Acquisition**: All members will be responsible for gathering and preparing the dataset, ensuring it’s clean and complete.
 
-Data Cleaning: Another team member will handle missing data, outliers, and data transformations to ensure the dataset is ready for analysis.
+**Data Cleaning**: Nguyen Tuan Minh, Ha Kien will handle missing data, outliers, and data transformations to ensure the dataset is ready for analysis.
 
-Data Analysis: A team member will focus on exploring the data, using statistical methods or machine learning algorithms to identify key predictors of academic success.
+**Data Analysis**: Le Thao Vy, Nguyen Anh Trung, Tran Ho Chi Thanh, Ha Kien will focus on exploring the data, using statistical methods or machine learning algorithms to identify key predictors of academic success.
 
-Data Visualization: A team member will create dashboards or visualizations to make the results accessible and actionable for stakeholders.
+**Data Visualization**: Le Thao Vy, Nguyen Anh Trung, Tran Ho Chi Thanh will create dashboards or visualizations to make the results accessible and actionable for stakeholders.
 
-Reporting and Pilot Deployment: One team member will compile the final findings into a report and help deploy the model or solution for initial testing in an academic setting.
+**Reporting and Pilot Deployment**: All members will compile the final findings into a report and help deploy the model or solution for initial testing in an academic setting.
