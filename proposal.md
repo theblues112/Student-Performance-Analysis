@@ -30,10 +30,10 @@
 
 **Data Acquisition**: All members will be responsible for gathering and preparing the dataset, ensuring it’s clean and complete.
 
-**Data Cleaning**: Nguyen Tuan Minh, Ha Kien will handle missing data, outliers, and data transformations to ensure the dataset is ready for analysis.
+**Data Cleaning**: Tran Ho Chi Thanh will handle missing data, outliers, and data transformations to ensure the dataset is ready for analysis.
 
-**Data Analysis**: Nguyen Anh Trung, Tran Ho Chi Thanh,  and Ha Kien will focus on exploring the data, using statistical methods or machine learning algorithms to identify key predictors of academic success.
+**Data Analysis**: Nguyen Anh Trung, Le Thao Vy,  and Ha Kien will focus on exploring the data, using statistical methods or machine learning algorithms to identify key predictors of academic success.
 
-**Data Visualization**: Le Thao Vy and Tran Ho Chi Thanh will create dashboards or visualizations to make the results accessible and actionable for stakeholders.
+**Data Visualization**: Le Thao Vy and Tuan Minh will create dashboards or visualizations to make the results accessible and actionable for stakeholders.
 
-**Reporting and Pilot Deployment**: Le Thao Vy, Nguyen Anh Trung, and Nguyen Tuan Minh will compile the final findings into a report and help deploy the model or solution for initial testing in an academic setting.
+**Reporting and Pilot Deployment**: all members will compile the final findings into a report and help deploy the model or solution for initial testing in an academic setting.
